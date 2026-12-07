@@ -52,18 +52,20 @@ people:
       development tasks. Earlier research in graph machine learning,
       computer vision, and HPC. From Shenzhen, China. Loves badminton.
 
-  # HFXE had no directory entries at all. These two are current students
-  # (the lab's other 2026 names are graduates, and are on alumni.html).
-  # Saba's bio is still summarised from her CSC feature, until she fills
-  # in her doc; Manali's below is her own.
+  # HFXE had no directory entries at all. These two are current students;
+  # the lab's other 2026 names are graduates, and are on alumni.html.
   - name: "Saba Khanmohammadi"
     slug: saba-khanmohammadi
     nophoto: true
     lab: hfxe
+    url: https://www.linkedin.com/in/saba-khanmohammadi/
     bio: >-
-      Finished her master's here and stayed on for the PhD, with a
-      <a href="https://csc.ncsu.edu/2026/10/saba-khanmohammadi-from-masters-to-ph-d/">Provost
-      Doctoral Fellowship</a>. Has interned at IBM twice.
+      First-year PhD student and a Provost Doctoral Fellow. Studies human
+      factors in software engineering: developer cognition, collaboration,
+      and human-AI interaction. MS in Computer Science here, BS in
+      Mathematics at East Carolina, and an internship at IBM along the
+      way. Off hours: playing guitar, going to concerts, travelling, and
+      exploring new coffee shops.
 
   - name: "Manali Teke"
     slug: manali-teke
@@ -74,6 +76,46 @@ people:
       Second-year PhD student from Pune, India. Works on human factors in
       software engineering and human–AI collaboration. Outside research
       she hikes, travels, makes handmade cards, and is a cat mom.
+
+  - name: "Biruk Tadesse"
+    slug: biruk-tadesse
+    email: batadess@ncsu.edu
+    lab: evolve
+    url:
+    bio: >-
+      Third-year PhD student from Ethiopia, where he studied software
+      engineering at Addis Ababa University. His research explores how AI
+      coding agents work, why they repeat mistakes, and how they can learn
+      from past attempts. He also studies code migration, with a focus on
+      translating C programs into Rust. Outside the lab he plays soccer.
+
+  - name: "Lawrence Arkoh"
+    slug: lawrence-arkoh
+    nophoto: true
+    lab: evolve
+    url: https://lawrencearkoh.github.io
+    bio: >-
+      Third-year PhD student from Ghana. His research lies at the
+      intersection of software engineering and AI, with a focus on
+      software architecture evolution, software modernization and
+      automated refactoring. He is particularly interested in how AI
+      agents can help maintain and evolve complex software systems, and
+      in making those agents more reliable and efficient.
+
+  - name: "Mohsen EsfandyariDoulabi"
+    slug: mohsen-esfandyaridoulabi
+    email: mesfand@ncsu.edu
+    lab: evolve
+    url: https://mohsen-esfandyari.github.io/
+    bio: >-
+      Third-year PhD student whose research sits at the intersection of
+      software engineering, software testing and agentic AI. He wants to
+      understand how AI agents approach complex software engineering
+      tasks, what makes them struggle or fail, and how their behaviour and
+      decision-making can be improved so they are reliable and efficient
+      on real work. Originally from Iran, where he did his undergraduate
+      studies at Azad University. Off hours: soccer, on the field and in
+      video games.
 
   - name: "Tural Mehtiyev"
     slug: tural-mehtiyev
@@ -152,6 +194,18 @@ people:
       contributions, and educational data mining. BS in CS from
       CSU Monterey Bay; originally from Hollister, California. Enjoys
       good food with good people, nice views, and long walks.
+
+  - name: "Ishrak Hayet"
+    slug: ishrak-hayet
+    email: ihayet@ncsu.edu
+    lab: swat
+    url: https://ihayet.github.io/
+    bio: >-
+      Final-year PhD student from Dhaka, Bangladesh. Works on software
+      reliability: he builds and tunes fuzzers using a combination of
+      program analysis and AI. Interned at IBM Research, and returns there
+      as a Research Scientist after graduating. Outside work he travels
+      and tries out new food.
 
   - name: "M M Abid Naziri"
     slug: abid-naziri
