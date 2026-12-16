@@ -1,0 +1,14 @@
+name: "Lingjun Liu"
+slug: lingjun-liu
+role: student
+lab: irl
+email: lliu39@ncsu.edu
+url: https://lingjunliu.github.io/
+photo: /img/students/lingjun-liu.jpg
+bio: >-
+  Third-year PhD student from Taiwan. Her research sits at the
+  intersection of software testing and AI for software engineering. She
+  studies why LLMs still write wrong code even when they have the right
+  repository context, and how to fix it: giving more precise
+  dependencies, plus the extra context that prevents those failures, at
+  lower cost.

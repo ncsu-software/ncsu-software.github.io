@@ -10,9 +10,9 @@ has_toc: false
 
 # <i class="fa-solid fa-medal" aria-hidden="true"></i> For Students
 
-Eight labs, and students in all of them. **PhD and all international
-applications for Fall close 15 December**, recommendation letters included
-([all deadlines](https://csc.ncsu.edu/academics/graduate/application-deadlines/)).
+Eight labs, and students in all of them. PhD and international
+applications for Fall 2027 closed December 15. **US master's applications are
+open until May 1** ([all deadlines](https://csc.ncsu.edu/academics/graduate/application-deadlines/)).
 
 - [Student Life](student-life.html): lab highlights, awards, defences, and how to apply.
 - [Live in Raleigh](raleigh.html): the city you would be moving to.

@@ -25,16 +25,17 @@ Who's who, lab by lab, with photos: the [student directory](directory.html).
 {: #apply}
 
 PhD (and all international) applications for Fall are due
-**December 15**, recommendation letters included. US master's: May 1
+**December 15** each year, recommendation letters included. US master's: May 1
 for Fall, October 15 for Spring. Full list:
 [CSC application deadlines](https://csc.ncsu.edu/academics/graduate/application-deadlines/).
 
 ## HFXE Lab (Sandeep Kuttal), 2026
 {: #hfxe}
 
-- Three PhDs finished and left for faculty and teaching posts, two of
-  them carrying honorable mentions from ACM CHI and ACM DIS 2026:
-  see [alumni](alumni.html).
+- Three PhDs finished: **Shandler Mason** (now tenure-track faculty at
+  Norfolk State; Honorable Mention, ACM DIS 2026), **Shahnewaz Leon**
+  (Honorable Mention, ACM CHI 2026) and **Sandeep Sthapit** (now teaching
+  faculty at a liberal arts college). See [alumni](alumni.html).
 - Saba Khanmohammadi finished her master's, stayed for the PhD
   ([feature](https://csc.ncsu.edu/2026/10/saba-khanmohammadi-from-masters-to-ph-d/){: aria-label="feature: Saba Khanmohammadi, IBM internships"}),
   won a **Provost Doctoral Fellowship**, and interned at IBM —
