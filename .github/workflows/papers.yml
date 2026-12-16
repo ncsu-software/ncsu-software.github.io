@@ -1,0 +1,54 @@
+# Weekly: look for new faculty papers and offer them as ONE pull request.
+# Never touches main. Script and rules: tools/papers/find.py
+name: papers
+on:
+  schedule:
+    - cron: "17 10 * * 1"   # Mondays 10:17 UTC = 5:17am EST, 6:17am EDT
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: papers
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: bot/papers
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: continue the open pull request, or start afresh from main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pr=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          echo "PR=$pr" >> "$GITHUB_ENV"
+          if [ -n "$pr" ]; then
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit origin/main
+          else
+            git checkout -B "$BRANCH" origin/main
+          fi
+      - name: find papers
+        env:
+          OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
+        run: python3 tools/papers/find.py
+      - name: open or update the pull request
+        run: |
+          git add _data/papers _data/seen.yml
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "papers: new from OpenAlex"
+          git diff --name-only --diff-filter=A origin/main... -- _data/papers > "$RUNNER_TEMP/new"
+          xargs python3 tools/papers/find.py --body < "$RUNNER_TEMP/new" > "$RUNNER_TEMP/body.md"
+          title="New papers: $(wc -l < "$RUNNER_TEMP/new" | tr -d ' ') to review"
+          if [ -n "$PR" ]; then
+            git push origin "$BRANCH"
+            gh pr edit "$PR" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          else
+            git push --force origin "$BRANCH"
+            gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          fi

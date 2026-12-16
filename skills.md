@@ -90,7 +90,8 @@ entries.
 
 > In github.com/ncsu-software/ncsu-software.github.io, add this item
 > to the site (a paper is a new file in `_data/papers/`, with fields as
-> in `_data/README.md`; big news also goes on the front page,
+> in `_data/README.md`, plus `favorite: true` to show it on News &
+> Publications; big news also goes on the front page,
 > `README.md`):
 > `<what happened, who, when>`. Receipt: `<URL>`.
 > Match the style of nearby items: one or two lines, the venue or

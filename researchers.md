@@ -11,5 +11,6 @@ has_toc: false
 # <i class="fa-solid fa-flask" aria-hidden="true"></i> For Researchers
 
 - [News & Publications](pubs.html): recent papers and news.
+- [All Papers](papers.html): published papers by year.
 - [Keynotes & Talks](keynotes.html): invited talks by our faculty.
 - [Faculty & Labs](faculty.html): eight labs and the people who lead them.

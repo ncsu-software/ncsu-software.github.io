@@ -1,6 +1,6 @@
 ---
 title: Keynotes
-nav_order: 2
+nav_order: 3
 description: "Invited talks and keynotes by NC State software engineering faculty."
 parent: For Researchers
 ---

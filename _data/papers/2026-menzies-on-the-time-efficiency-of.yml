@@ -3,3 +3,4 @@ people: [tim-menzies]
 venue: "IEEE Transactions on Software Engineering, 2026"
 year: 2026
 order: 2
+favorite: true

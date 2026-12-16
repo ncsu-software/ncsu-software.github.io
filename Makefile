@@ -39,6 +39,9 @@ a11y: ## build, then scan every page for WCAG 2.1 AA problems (see accessibility
 	  (cd tools/a11y && node scan.js); rc=$$?; \
 	  kill $$srv; exit $$rc
 
+papers: ## look for new faculty papers, write them to _data/papers
+	python3 tools/papers/find.py
+
 all: ## stamp README's header (after front matter, before first h1) on every *.md
 	for f in *.md; do \
 	  [ "$$f" = "README.md" ] && continue; \
@@ -62,7 +65,7 @@ sh: $(Rc)/init.lua $(Rc)/bashrc ## tuned bash (config from this Makefile)
 	env -u MAKEFLAGS -u MFLAGS -u MAKELEVEL here=$(Top) rc=$(Rc) \
 	  bash --rcfile $(Rc)/bashrc -i || true
 
-.PHONY: help pull push view a11y all vi sh
+.PHONY: help pull push view a11y papers all vi sh
 
 # ---------------------------------------------- bash config (make sh)
 #sh # tuned interactive bash; enter via `make sh`, which sets
