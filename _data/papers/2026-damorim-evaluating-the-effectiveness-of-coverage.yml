@@ -1,8 +1,8 @@
-title: "Evaluating the Effectiveness of Coverage-Guided Fuzzing for Testing Deep Learning Library APIs"
+title: "How Effective Is Coverage-Guided Fuzzing to Test Deep Learning Library APIs?"
 people: [marcelo-damorim]
 venue: "ICST 2026"
 year: 2026
-url: https://arxiv.org/abs/2509.14626
+url: https://doi.org/10.1109/icst69053.2026.00023
 award: "IEEE Computer Society TCSE Best Student Paper Award"
 order: 1
 favorite: true
