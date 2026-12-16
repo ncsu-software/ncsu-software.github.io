@@ -1,5 +1,5 @@
 {% comment %} Pick Your Professor: topic matrix + detail card.
-   Data: _data/topics.yml. NB: theme minifies HTML to one line, so no // comments in the script. {% endcomment %}
+   Data: _data/topics.yml, joined with _data/people and _data/labs. NB: theme minifies HTML to one line, so no // comments in the script. {% endcomment %}
 <table id="pick-matrix" class="pick-matrix"></table>
 <div class="pick-legend">
   <span><b class="l1" aria-hidden="true">&middot;</b> some</span><span><b class="l2" aria-hidden="true">+</b> active</span><span><b class="l3" aria-hidden="true">&#9679;</b> core</span>
@@ -10,13 +10,15 @@
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var D = {{ site.data.topics | jsonify }};
-  var P = D.profs, IMG = "{{ '/img/' | relative_url }}";
+  var WHO = { {%- for t in site.data.topics.profs %}{% assign who = site.data.people[t.person] %}{% assign lab = site.data.labs[who.lab] %}
+    {{ t.person | jsonify }}: {"name": {{ who.name | jsonify }}, "img": {{ who.photo | relative_url | jsonify }}, "lab": {{ lab.label | default: lab.name | jsonify }}, "url": {{ lab.url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %} };
+  var P = D.profs.map(function (p) { return Object.assign({}, p, WHO[p.person]); });
   var card = document.getElementById("pick-card");
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
   var fr = null, fc = null, m = document.getElementById("pick-matrix");
   function show(j) {
     var p = P[j], kind = {n: "neural AI", s: "symbolic AI", ns: "neural and symbolic AI"}[p.ai];
-    card.innerHTML = '<img class="headshot" src="' + IMG + esc(p.img) + '" alt="' + esc(p.name) + '"><div class="nm">' + esc(p.name) + '</div><div class="muted">' + esc(p.lab) + ' · ' + esc(p.zone) +
+    card.innerHTML = '<img class="headshot" src="' + esc(p.img) + '" alt="' + esc(p.name) + '"><div class="nm">' + esc(p.name) + '</div><div class="muted">' + esc(p.lab) + ' · ' + esc(p.zone) +
       (kind ? ' · ' + kind : '') + '</div><p>' + esc(p.text) + '</p><div>' +
       p.tags.map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join('') +
       '</div><p><a href="' + esc(p.url) + '">Visit the lab site</a></p>';

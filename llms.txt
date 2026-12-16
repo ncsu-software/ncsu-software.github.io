@@ -20,8 +20,9 @@ Site: {{ site.url }}
 {%- endfor %}
 
 ## Faculty
-{%- for f in site.data.faculty %}
-- {{ f.name }}{% if f.url %} — {{ f.url }}{% else %} — {{ '/faculty.html' | absolute_url }}{% endif %}
+{%- assign faculty = site.data.people | where: "role", "faculty" | sort: "name" %}
+{%- for f in faculty %}
+- {{ f.name }} — {{ site.data.labs[f.lab].url }}
 {%- endfor %}
 
 ## Admissions

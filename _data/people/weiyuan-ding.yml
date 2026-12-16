@@ -1,0 +1,12 @@
+name: "Weiyuan Ding"
+slug: weiyuan-ding
+role: student
+lab: softmax
+email: wding8@ncsu.edu
+url: https://thefatblue.github.io/
+photo: /img/students/weiyuan-ding.jpg
+bio: >-
+  PhD student (joined as a master's student in 2025 and stayed on).
+  Works on how far we can trust LLMs on software engineering tasks
+  (EvaLooop, AEGIS), and lately on causal inference. From China;
+  undergrad at Peking University. Usually out taking photos.

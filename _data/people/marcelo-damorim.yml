@@ -1,0 +1,11 @@
+name: "Marcelo D'Amorim"
+slug: marcelo-damorim
+role: faculty
+lab: swat
+email: mdamori@ncsu.edu
+photo: /img/marcelo.png
+bio: >-
+  runs [SWAT: SoftWare Analysis and
+  Testing](https://damorim.github.io/): software testing and
+  reliability — systematic testing, debugging, and the fight against
+  flaky tests.

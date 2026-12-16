@@ -1,0 +1,13 @@
+name: "Xiang Lan"
+slug: xiang-lan
+role: student
+lab: softmax
+email: xlan4@ncsu.edu
+url: https://www.linkedin.com/in/xiang-lan-0aba58173/
+photo: /img/students/xiang-lan.jpg
+bio: >-
+  Third-year PhD student working on trustworthy AI for code and
+  efficient ML systems. Research focus: the security of code LLMs,
+  especially backdoor attacks and vulnerability detection. Previously
+  interned at Google on ML performance debugging. Off hours: hiking
+  and fishing.

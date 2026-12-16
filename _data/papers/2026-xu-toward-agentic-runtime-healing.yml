@@ -1,0 +1,8 @@
+title: "Toward Agentic Runtime Healing"
+people: [bowen-xu]
+venue: "Communications of the ACM, October 2026"
+year: 2026
+url: https://doi.org/10.1145/3800691
+note: >-
+  self-healing software at runtime, with LLM agents in the loop
+order: 2

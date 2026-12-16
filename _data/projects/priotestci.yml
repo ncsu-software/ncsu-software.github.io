@@ -1,0 +1,4 @@
+name: "PrioTestCI"
+lab: hfxe
+url: https://github.com/ShubhamDesai/CI-Optimization
+note: "CI test prioritization"

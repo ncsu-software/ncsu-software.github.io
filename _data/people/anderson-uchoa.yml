@@ -1,0 +1,15 @@
+# Not a student: a visiting postdoc who filled in a student form. Listed
+# because he asked to be, with the note making the status clear.
+name: "Anderson Uchôa"
+slug: anderson-uchoa
+role: visitor
+lab: evolve
+url: https://anderson-uchoa.github.io/
+note: "visiting postdoc"
+bio: >-
+  Associate Professor at the Federal University of Ceará in Brazil,
+  where he leads the RESET Lab, and a visiting postdoctoral researcher
+  here. PhD and MSc in Informatics from PUC-Rio. Works on software
+  evolution, code review, technical debt and AI for software
+  engineering, and is currently interested in how AI coding agents
+  change development practice. Off hours: travel and new places.

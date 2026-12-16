@@ -62,10 +62,11 @@ entries.
 > doc that still says "your 4-10 lines here". Email and home page
 > are required: list docs missing either.
 >
-> For each filled-in doc, add or update an entry in
-> `_data/students.yml` in the repo
-> github.com/ncsu-software/ncsu-software.github.io: name, slug
-> (first-last), lab key, email, home page URL, and the bio cut to 3-5 lines, third
+> For each filled-in doc, add or update the student's own file,
+> `_data/people/<slug>.yml`, in the repo
+> github.com/ncsu-software/ncsu-software.github.io (fields are listed
+> in `_data/README.md`): name, slug (first-last), `role: student`, lab
+> key, email, home page URL, photo, and the bio cut to 3-5 lines, third
 > person, plain English, no emoji. Keep every fact the student gave;
 > add none.
 >
@@ -88,7 +89,9 @@ entries.
 {: #news}
 
 > In github.com/ncsu-software/ncsu-software.github.io, add this item
-> to `pubs.md` (and, if it is big news, the front page `README.md`):
+> to the site (a paper is a new file in `_data/papers/`, with fields as
+> in `_data/README.md`; big news also goes on the front page,
+> `README.md`):
 > `<what happened, who, when>`. Receipt: `<URL>`.
 > Match the style of nearby items: one or two lines, the venue or
 > award in bold, a link to the source. No adjectives the source does
@@ -98,7 +101,7 @@ entries.
 {: #bio}
 
 > In github.com/ncsu-software/ncsu-software.github.io, find my
-> paragraph on `faculty.md` (I am `<name>`). Rewrite it from this:
+> file in `_data/people/` (I am `<name>`). Rewrite its `bio` from this:
 > `<your notes or CV link>`. Keep it the same length as the other
 > bios, plain English, with links for each claim. Commit and push to
 > main, and show me the before and after.
@@ -117,11 +120,13 @@ entries.
 ## 5. Add an internship or alumni entry
 {: #alumni}
 
-> In github.com/ncsu-software/ncsu-software.github.io, add
-> `<student>` (`<lab>`, `<degree and year>`) to
-> `<internships.md or alumni.md>`: `<company/role or where they are
-> now>`. Receipt: `<URL>`. Match the existing format. Commit and
-> push to main.
+> In github.com/ncsu-software/ncsu-software.github.io, record
+> `<student>` (`<lab>`, `<degree and year>`): `<company/role or where
+> they are now>`. Receipt: `<URL>`. An internship goes in
+> `internships.md`, matching the existing format. For a graduate, edit
+> (or create) `_data/people/<slug>.yml`: set `role: alumni`, `degree`,
+> `year` and `now`, and remove the old student `bio`; see
+> `_data/README.md`. Commit and push to main.
 
 ## 6. Fix an open issue
 {: #issues}
@@ -146,7 +151,7 @@ entries.
 
 Usually run as the last step of [skill 1](#directory).
 
-> Using the `students` Drive folder and `_data/students.yml`, draft
+> Using the `students` Drive folder and the `role: student` files in `_data/people/`, draft
 > two broadcast emails for me to send (do not send them):
 > (1) to students now in the [directory](https://ncsu.software/directory.html):
 > check your entry, report fixes as GitHub issues;

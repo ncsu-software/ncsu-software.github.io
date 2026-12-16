@@ -1,0 +1,15 @@
+name: "M M Abid Naziri"
+slug: abid-naziri
+role: student
+lab: swat
+email: mnaziri@ncsu.edu
+url: https://abidnazirisami.github.io/
+photo: /img/students/abid-naziri.jpg
+bio: >-
+  Finds bugs in complex software: systems whose inputs must meet
+  intricate constraints or whose correct behavior is hard to specify.
+  Builds techniques that generate test inputs and oracles for
+  foundational software such as deep-learning libraries, compilers,
+  and LLM-serving engines, where one bug can reach thousands of
+  downstream apps. From Bangladesh. Off hours: video games, friends,
+  and the occasional bit of music.

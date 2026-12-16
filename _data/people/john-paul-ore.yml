@@ -1,0 +1,10 @@
+name: "John-Paul Ore"
+slug: john-paul-ore
+role: faculty
+lab: robots
+email: jwore@ncsu.edu
+photo: /img/johnpaul.jpg
+bio: >-
+  runs [Robust Robots](https://jpwco.com/): the software side of
+  robotics — finding and fixing the bugs (like physical-unit
+  mismatches) that make real machines fail in the real world.

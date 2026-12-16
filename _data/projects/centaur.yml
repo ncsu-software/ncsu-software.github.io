@@ -1,0 +1,6 @@
+name: "Centaur"
+lab: swat
+url: https://github.com/ncsu-swat/centaur
+note: >-
+  tests deep learning libraries via neurosymbolic constraint learning;
+  ICSE 2026

@@ -1,0 +1,12 @@
+{%- comment -%} Photo slideshow. {% raw %}{% include marquee.html page="home" %}{% endraw %}
+   Photos: _data/pics/*.yml whose `page` matches, in `order`. {%- endcomment -%}
+{%- assign pics = site.data.pics | where: "page", include.page | sort: "order", "last" -%}
+<div class="marquee" id="marquee-{{ include.page }}">
+{%- for p in pics %}
+  <figure{% if forloop.first %} class="on"{% endif %}><img src="{{ p.file | relative_url }}" alt="{{ p.alt | default: p.caption }}"{% unless forloop.first %} loading="lazy"{% endunless %}><figcaption>{{ p.caption }}</figcaption></figure>
+{%- endfor %}
+  <button type="button" class="marquee-arrow prev" aria-label="Previous photo">&#10094;</button>
+  <button type="button" class="marquee-arrow next" aria-label="Next photo">&#10095;</button>
+  <div class="marquee-dots"></div>
+</div>
+{% include marquee_script.html %}

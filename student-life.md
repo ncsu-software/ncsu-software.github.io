@@ -9,19 +9,7 @@ description: "Student life in software engineering at NC State: lab highlights, 
 
 # <i class="fa-solid fa-medal" aria-hidden="true"></i> Student Life
 
-<div class="marquee">
-  <figure class="on"><img src="img/marquee/graduation.jpg" alt="PhD graduation day"><figcaption>PhD graduation day</figcaption></figure>
-  <figure><img src="img/marquee/wesley_photo_100401.jpg" alt="Above Rio, between ICSE 2026 sessions" loading="lazy"><figcaption>Above Rio, between ICSE 2026 sessions</figcaption></figure>
-  <figure><img src="img/marquee/conference_lunch.jpg" alt="Lunch between conference sessions" loading="lazy"><figcaption>Lunch between conference sessions</figcaption></figure>
-  <figure><img src="img/marquee/group_dinner.jpg" alt="Group dinner" loading="lazy"><figcaption>Group dinner</figcaption></figure>
-  <figure><img src="img/marquee/kishan_ssbse26.jpg" alt="Kishan Kumar Ganguly presents Zoom, Don't Wander at SSBSE 2026" loading="lazy"><figcaption>Kishan Kumar Ganguly presents Zoom, Don't Wander at SSBSE 2026</figcaption></figure>
-  <figure><img src="img/marquee/hotel_hacking.jpg" alt="Deadline night: hacking in a conference hotel room" loading="lazy"><figcaption>Deadline night: hacking in a conference hotel room</figcaption></figure>
-  <figure><img src="img/marquee/sandeep_photo_17.jpg" alt="Shahnewaz Leon's PhD defense, September 2026" loading="lazy"><figcaption>Shahnewaz Leon's PhD defense, September 2026</figcaption></figure>
-  <button type="button" class="marquee-arrow prev" aria-label="Previous photo">&#10094;</button>
-  <button type="button" class="marquee-arrow next" aria-label="Next photo">&#10095;</button>
-  <div class="marquee-dots"></div>
-</div>
-{% include marquee_script.html %}
+{% include marquee.html page="student-life" %}
 
 Our students defend PhDs, win paper awards, intern on three
 continents, and occasionally climb a mountain. Highlights by lab

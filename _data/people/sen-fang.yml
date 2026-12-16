@@ -1,0 +1,14 @@
+name: "Sen Fang"
+slug: sen-fang
+role: student
+lab: softmax
+email: sfang9@ncsu.edu
+url: https://tomasandersonfang.github.io/
+photo: /img/students/sen-fang.jpg
+bio: >-
+  PhD student who started at NC State in 2024. Works on LLMs for code
+  and security: LLM agents that find software vulnerabilities (AEGIS),
+  and benchmarks for that area (VEXED, CodeQL-Bench). Has also studied
+  how robust code LLMs really are (EvaLooop, quantized LLMs). Outside
+  the lab he cooks, looks at the stars, and has played Dota 2 for
+  about 20 years (Invoker main).

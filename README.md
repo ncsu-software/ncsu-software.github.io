@@ -11,16 +11,7 @@ has_toc: false
 
 # <i class="fa-solid fa-paw" aria-hidden="true"></i> SE @ NCSU
 
-<div class="marquee" id="marquee">
-  <figure class="on"><img src="img/marquee/wiser_lab_dinner.jpg" alt="WISER lab dinner"><figcaption>WISER lab dinner</figcaption></figure>
-  <figure><img src="img/marquee/wesley_research_group_lunch.jpg" alt="Research group lunch" loading="lazy"><figcaption>Research group lunch</figcaption></figure>
-  <figure><img src="img/marquee/icse26_wiser_group.jpg" alt="The NC State crew at ICSE 2026, Rio" loading="lazy"><figcaption>The NC State crew at ICSE 2026, Rio</figcaption></figure>
-  <figure><img src="img/marquee/sandeep_photo_02.jpg" alt="Wolfpack signs on the conference circuit" loading="lazy"><figcaption>Wolfpack signs on the conference circuit</figcaption></figure>
-  <button type="button" class="marquee-arrow prev" aria-label="Previous photo">&#10094;</button>
-  <button type="button" class="marquee-arrow next" aria-label="Next photo">&#10095;</button>
-  <div class="marquee-dots"></div>
-</div>
-{% include marquee_script.html %}
+{% include marquee.html page="home" %}
 
 | <i class="fa-solid fa-ranking-star badge40" aria-hidden="true"></i> by the numbers | <i class="fa-solid fa-graduation-cap badge40" aria-hidden="true"></i> study with us | <i class="fa-solid fa-handshake badge40" aria-hidden="true"></i> work with us |
 |----------------|---------------|--------------|

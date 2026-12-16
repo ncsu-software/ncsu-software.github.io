@@ -1,0 +1,15 @@
+name: "Hui Sun"
+slug: hui-sun
+role: student
+lab: evolve
+email: hsun26@ncsu.edu
+url: https://sunhui26yeah.github.io/
+photo: /img/students/hui-sun.jpg
+bio: >-
+  Fourth-year PhD student. When an LLM or coding agent says two pieces
+  of code behave the same, can we trust it? Hui studies this through
+  code migration: how well LLMs judge cross-language equivalence, and
+  how often agents that port ML projects from GPUs to TPUs report a
+  "successful" migration that is actually wrong. Interned with
+  Google's Core ML team; joins Google full-time (Core ML Frameworks &
+  Compiler) after graduating. Off hours: swimming, camping, hiking.

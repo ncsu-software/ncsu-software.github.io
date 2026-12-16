@@ -13,13 +13,14 @@ Who works on what, lab by lab.<br>
 Student here and not listed (or something is wrong)? See
 [add yourself](#add).
 
-{% for lab in site.data.students.labs %}
-{% assign folks = site.data.students.people | where: "lab", lab.key | sort: "name" %}
+{% assign labs = site.data.labs | where_exp: "l", "l.key" | sort: "key" %}
+{% for lab in labs %}
+{% assign folks = site.data.people | where: "lab", lab.key | where_exp: "p", "p.role != 'faculty'" | where_exp: "p", "p.role != 'alumni'" | sort: "name" %}
 {% if folks.size > 0 %}
-<h2 id="{{ lab.key }}">{{ lab.name }} <small>({{ lab.prof }})</small></h2>
+<h2 id="{{ lab.key }}">{{ lab.name }} <small>({{ site.data.people[lab.lead].name }})</small></h2>
 <div class="dir">
 {% for p in folks %}
-{% if p.nophoto %}{% assign src = "/img/students/placeholder.svg" | relative_url %}{% else %}{% assign src = "/img/students/" | append: p.slug | append: ".jpg" | relative_url %}{% endif %}
+{% assign src = p.photo | default: "/img/students/placeholder.svg" | relative_url %}
 <div class="dir-card" id="{{ p.slug }}">
   <img src="{{ src }}" alt="{{ p.name }}" loading="lazy">
   <div>

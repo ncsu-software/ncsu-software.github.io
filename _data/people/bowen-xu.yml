@@ -1,0 +1,10 @@
+name: "Bowen Xu"
+slug: bowen-xu
+role: faculty
+lab: softmax
+email: bxu22@ncsu.edu
+photo: /img/bowen.png
+bio: >-
+  runs [SoftMax](https://ncsu-softmax.github.io/): AI for software
+  engineering — mining software repositories and building code
+  intelligence tools that read, write, and review code.

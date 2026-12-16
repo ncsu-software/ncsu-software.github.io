@@ -1,0 +1,17 @@
+name: "Kishan Kumar Ganguly"
+slug: kishan-kumar-ganguly
+role: student
+lab: irl
+email: kgangul@ncsu.edu
+url: https://kkganguly.github.io/
+photo: /img/students/kishan-kumar-ganguly.jpg
+bio: >-
+  PhD student from Bangladesh. His research asks how to make reliable
+  decisions about complex software and AI systems when data, time and
+  compute are all short: data-efficient optimization, software
+  testing, and cheap evaluation of LLM-based systems. Recent work
+  includes How Low Can You Go? (FSE 2026), Zoom, Don't Wander (SSBSE
+  2026) and From Coverage to Causes (IST 2026). The recurring theme is
+  asking how much experimentation is actually needed to reach a
+  trustworthy conclusion. Outside research: video games and travel,
+  preferably without turning either into another optimization problem.

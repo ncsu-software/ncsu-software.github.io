@@ -1,0 +1,8 @@
+title: "How Low Can You Go? The Data-Light SE Challenge"
+people: [tim-menzies]
+year: 2026
+url: https://dl.acm.org/doi/10.1145/3808192
+note: >-
+  across 100+ SE optimization tasks, a few dozen labels and some very
+  simple learners match tools that are far slower and far more complex
+order: 1

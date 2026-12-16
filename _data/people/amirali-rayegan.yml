@@ -1,0 +1,15 @@
+name: "Amirali Rayegan"
+slug: amirali-rayegan
+role: student
+lab: irl
+email: arayega@ncsu.edu
+url: https://amiiralii.github.io/
+photo: /img/students/amirali-rayegan.jpg
+bio: >-
+  Third-year PhD student working on label-efficient software
+  optimization. His aim is to come at optimization from several
+  directions at once — explainability, stability, performance — so
+  that the tools are practical enough for practitioners to adopt.
+  Hence Minimal Data, Maximum Clarity (JSS 2026) arrives alongside a
+  causal investigation paper (SANER 2026) and an instability paper
+  (TSE).

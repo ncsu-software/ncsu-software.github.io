@@ -1,0 +1,6 @@
+name: "FlashFuzz"
+lab: swat
+url: https://github.com/ncsu-swat/FlashFuzz
+note: >-
+  coverage-guided fuzzing of deep learning library APIs; ICST 2026
+  Best Student Paper

@@ -11,49 +11,38 @@ parent: For Students
 
 Where our graduates went next. (Faculty: send us more!)
 
-## HFXE Lab (Sandeep Kuttal)
+{% assign labs = site.data.labs | where_exp: "l", "l.key" | sort: "key" -%}
+{% for lab in labs -%}
+{% assign grads = site.data.people | where: "lab", lab.key | where: "role", "alumni" | sort: "name" -%}
+{% if grads.size > 0 -%}
+{% assign faces = grads | where_exp: "p", "p.photo" -%}
+{% assign told = grads | where_exp: "p", "p.bio" -%}
+{% assign listed = grads | where_exp: "p", "p.now" -%}
 
+## {{ lab.name }} ({{ site.data.people[lab.lead].name }})
+
+{% if faces.size > 0 -%}
 <div class="faces">
-  <div class="face"><img src="img/students/shandler-mason.jpg" alt="Shandler Mason"><b>Shandler Mason</b><span>HFXE, PhD 2026</span></div>
-  <div class="face"><img src="img/students/leon-shahnewaz.jpg" alt="Shahnewaz Leon"><b>Shahnewaz Leon</b><span>HFXE, PhD 2026</span></div>
+{%- for p in faces %}
+  <div class="face"><img src="{{ p.photo | relative_url }}" alt="{{ p.name }}"><b>{{ p.name }}</b><span>{{ lab.name | remove: " Lab" }}, {{ p.degree }} {{ p.year }}</span></div>
+{%- endfor %}
 </div>
-
-- **Shandler Mason** (PhD 2026, HFXE Lab) joined Norfolk State as
-  tenure-track faculty
-  ([feature](https://engr.ncsu.edu/news/2026/04/29/shandler-mason-human-centered-software-engineering/){: aria-label="feature: Shandler Mason joins Norfolk State faculty"}).
-  Her remote-collaboration paper took an **Honorable Mention at
-  ACM DIS 2026**
-  ([NC State News](https://news.ncsu.edu/2026/05/improving-online-collaboration/)).
-- **Shahnewaz Leon** (PhD 2026, HFXE Lab): his "Where Will They
-  Click Next?" earned an **Honorable Mention at ACM CHI 2026**
-  ([feature](https://csc.ncsu.edu/2026/04/shahnewaz-leon-sandeep-kuttal-receive-honorable-mention-at-acm-chi/){: aria-label="feature: Shahnewaz Leon, CHI 2026 Honorable Mention"}).
-- **Sandeep Sthapit** (PhD 2026, HFXE Lab) joined a liberal arts
-  college as teaching faculty.
-
-## Irrational Research Lab (Tim Menzies)
-
+{% endif %}
+{% for p in told -%}
+- **{{ p.name }}** ({{ p.degree }} {{ p.year }}, {{ lab.name }}){% assign first = p.bio | slice: 0 %}{% if first == ":" %}{{ p.bio }}{% else %}{{ p.bio | prepend: " " }}{% endif %}
+{% endfor %}
+{% if listed.size > 0 -%}
 PhD graduates, and where they are now.
 
 | Year | Name | Where now |
 |------|------|-----------|
-| 2024 | Andre Lutosa | Red Hat |
-|  | Kewen Peng | Meta |
-|  | Rahul Yedida | Lexis Nexis |
-| 2023 | Sherry (Xueqi) Yang | Oracle |
-|  | Xiao Ling | Meta |
-|  | Suvodeep Majumder | AWS |
-| 2021 | Rui Shu | Hong Kong |
-|  | Shrikanth Chandrasekaran | Oracle |
-|  | Tianpei (Patrick) Xia | NewsBreak |
-|  | Huy Tu | LinkedIn |
-| 2020 | Joymallya Chakraborty | Amazon |
-| 2019 | Zhe Yu | RIT |
-|  | Rahul Krishna | IBM Research |
-|  | Jianfeng Chen | Meta |
-|  | Amritanshu Agrawal | TikTok |
-|  | Vivek Nair | Meta |
-| 2018 | Wei Fu | Meta |
-| 2014 | Abdel Salam Sayyad | Birzeit U. |
-|  | Fayola Peters | J&amp;J |
-|  | Joe Krall | Cloudvirga |
+{% assign years = listed | group_by: "year" | sort: "name" | reverse -%}
+{% for y in years -%}
+{% for p in y.items -%}
+| {% if forloop.first %}{{ y.name }}{% endif %} | {{ p.name }} | {{ p.now | escape }} |
+{% endfor -%}
+{% endfor -%}
 {: .tight}
+{% endif %}
+{% endif -%}
+{% endfor %}
