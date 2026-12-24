@@ -2,48 +2,65 @@
 title: Home
 nav_order: 1
 permalink: /
-description: "NCSU SE: the software engineering group at NC State University: eight research labs, a top-five US SE group by research output. Study with us, work with us, and use our tools and data."
+description: "NCSU SE: the software engineering group at NC State University: eight research labs, 4th in the US by SE research output. Study with us, work with us, and use our tools and data."
 has_children: true
 has_toc: false
 ---
 
-{% include badges.html %}
+<div class="dh" markdown="0">
 
-# <i class="fa-solid fa-paw" aria-hidden="true"></i> SE @ NCSU
+<div class="dh-nums">
+  <div class="dh-num"><b><a href="rankings.html">#4</a></b><span>in the US by SE research output</span></div>
+  <div class="dh-num"><b>20</b><span>SE faculty &mdash; most in the North America top ten</span></div>
+  <div class="dh-num"><b>#11</b><span>US News undergrad SE</span></div>
+</div>
 
-{% include marquee.html page="home" %}
+<figure class="dh-hero">
+  <img src="/img/marquee/icse26_wiser_group.jpg" alt="The NC State crew at ICSE 2026 in Rio">
+  <figcaption>The NC State crew at ICSE 2026, Rio</figcaption>
+</figure>
 
-| <i class="fa-solid fa-ranking-star badge40" aria-hidden="true"></i> by the numbers | <i class="fa-solid fa-graduation-cap badge40" aria-hidden="true"></i> study with us | <i class="fa-solid fa-handshake badge40" aria-hidden="true"></i> work with us |
-|----------------|---------------|--------------|
-| <span class="dot">By research output, a **top-five SE group in the US** ([CSRankings](https://csrankings.org/#/fromyear/2015/toyear/2026/index?soft&northamerica)).</span><span class="dot">**Twenty faculty** publishing in software engineering &mdash; more than any other group in the North America top ten.</span><span class="dot">[**#11** US News undergrad SE](https://csc.ncsu.edu/2025/10/ncstatecs-software-engineering-program-shine-in-latest-u-s-news-rankings/) (2026, up from #17).</span><span class="dot">Graduate CS [among US News' top-ranked programs](https://csc.ncsu.edu/2026/04/grad-programs-climb-atop-the-rankings/).</span> | <span class="dot">Eight [labs](faculty.html), one question: how to build better software.</span><span class="dot">Pick your people: [faculty](faculty.html).</span><span class="dot">**Meet our students:** the [student directory](directory.html).</span><span class="dot">Then apply via [grad office admissions](https://csc.ncsu.edu/academics/graduate/future-graduate-students/).</span><span class="dot">PhD and international applications for Fall 2027 closed December 15. **US master's applications are open until May 1** ([all deadlines](https://csc.ncsu.edu/academics/graduate/application-deadlines/)).</span> | <span class="airow"><span class="dot"><a href="ai.html">How we use <span class="aihead">AI</span>&nbsp;</a></span></span><span class="dot">Every [faculty](faculty.html) email is one click away &mdash; talk to us.</span><span class="dot">Our tools and data ship: see [For Industry](industry.html).</span> |
-{: .hero}
 
-{% include csrankings.html %}
+<div class="dh-story dh-lead">
+  <a href="news.html">Three ICSE 2027 papers for the HFXE lab</a>
+  <span>Sandeep Kuttal's group lands in three tracks at once &mdash; SEIS (20% acceptance),
+  the SE4ALL workshop, and Journal-First. Saba Khanmohammadi has three acceptances in her
+  first semester as a PhD student.</span>
+</div>
 
-<table>
-  <thead>
-    <tr>
-      <th><i class="fa-solid fa-newspaper badge40" aria-hidden="true"></i> news &amp; publications</th>
-      <th><i class="fa-solid fa-trophy badge40" aria-hidden="true"></i> honors</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td markdown="span">**Congratulations, Dr. Leon and Dr. Sthapit!** Two new PhDs from Sandeep Kuttal's HFXE lab, Fall 2026.<br><span class="dot">**Shahnewaz Leon**: "Modeling Code Navigation in Individual, Social, and Collective Context"; Honorable Mention at CHI 2026.</span><span class="dot">**Sandeep Sthapit**: now teaching faculty at a liberal arts college.</span>More: [alumni](alumni.html).<br><br><img src="img/icse26_backport.jpg" alt="NC State paper on the ICSE 2026 stage in Rio" width="320"><br>**On the ICSE 2026 main stage in Rio**: NC State work on LLM-assisted maintenance of the Robot Operating System (Assunção, Xu, and students). More: [pubs](pubs.html).<br><br>**Bowen Xu** to partner with Red Hat on [AI governance and safety](https://engr.ncsu.edu/news/2026/08/05/nc-state-engineering-and-red-hat-partner-on-ai-governance-and-safety/) — automated workflows that turn governance policy into production-ready systems.<br><br>Fresh this year at top venues:<br><span class="dot">[Toward Agentic Runtime Healing](https://doi.org/10.1145/3800691) (Xu), **CACM**.</span><span class="dot">[How Do Developers Interact with AI?](https://doi.org/10.1145/3808120) (Stolee), **FSE 2026**.</span><span class="dot">[Testing Deep Learning Libraries via Neurosymbolic Constraint Learning](https://damorim.github.io/publications/Naziri_ETAL_ICSE26_1.pdf) (D'Amorim), **ICSE 2026**.</span><span class="dot">On the Time Efficiency of Code Generated and Optimized by LLMs (Menzies), **IEEE TSE**.</span><br>More: [news &amp; publications](pubs.html).</td>
-      <td markdown="span">**Bowen Xu**: ACM SIGSOFT Distinguished Paper, ICPC 2026; IEEE TCSE Distinguished Paper, ICSME 2026.<br><br>**Marcelo D'Amorim**: IEEE TCSE Best Student Paper, ICST 2026, for ["Evaluating the Effectiveness of Coverage-Guided Fuzzing for Testing Deep Learning Library APIs"](https://arxiv.org/abs/2509.14626).<br><br>**Honorable Mention at CHI 2026** for ["Where Will They Click Next?"](https://csc.ncsu.edu/2026/04/shahnewaz-leon-sandeep-kuttal-receive-honorable-mention-at-acm-chi/) (Shahnewaz Leon & Sandeep Kuttal) — top of 7,500+ submissions.<br><br>**Shandler Mason** (PhD student, HFXE): [DIS 2026 Honorable Mention](https://news.ncsu.edu/2026/05/improving-online-collaboration/) for her remote-collaboration paper.<br><br>**Tim Menzies**: ACM Fellow, IEEE Fellow, ASE Fellow, member of inaugural class of the [ACM SIGSOFT Software Engineering Academy](https://csc.ncsu.edu/2026/09/williams-menzies-inducted-into-inaugural-class-of-the-acm-sigsoft-software-engineering-academy/); named a 2026 Springer Nature Editor of Distinction (for EiC, [Automated SE](https://link.springer.com/journal/10515)).<br><br>**Wesley Assunção**: ACM SIGSOFT Distinguished Paper Award, FSE 2024, for "Understanding Developers' Discussions and Perceptions on Non-Functional Requirements: The Case of the Spring Ecosystem".<br><br><span class="keybox"><span class="keyhead"><i class="fa-solid fa-microphone-lines keynote-ico" aria-hidden="true"></i> **Keynotes**</span><span class="dot">**Katie Stolee**: [FSE 2026 New Faculty Symposium](https://conf.researchr.org/track/fse-2026/fse-2026-new-faculty-symposium).</span><span class="dot">**Sandeep Kuttal**: [ACM Tech Talk](https://learning.acm.org/techtalks); ACM SIGSOFT webinar; ETH Zurich.</span><span class="dot">**Tim Menzies**: [ESEM 2025](https://timm.fyi/esem25.pdf); [SSBSE 2026](https://timm.fyi/26less.pdf); [open source @ Cloud Native RTP 2026](pdfs/26oss.pdf).</span><span class="dot">**Wesley Assunção**: [SPLC 2025 Doctoral Symposium](https://wesleyklewerton.github.io/publications/SPLC2025_DoctoralSymposium_2025Sept.pdf); [GI @ ICSE 2026](https://wesleyklewerton.github.io/cv.html).</span>More: [keynotes](keynotes.html).</span></td>
-    </tr>
-  </tbody>
-</table>
+<div class="dh-story">
+  <a href="news.html">Three SANER 2027 papers</a>
+  <span>New on the Agentic AI4SE track: selecting SE agents under budget. Plus two
+  Journal-First presentations: data-centric fuzzing for JavaScript engines, and a heuristic
+  for explaining optimization. Richmond, VA, March 9&ndash;12.</span>
+</div>
 
-<table class="service">
-  <thead>
-    <tr>
-      <th><i class="fa-solid fa-handshake badge40" aria-hidden="true"></i> service</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td markdown="span"><span class="dot">**Journal boards**: Tim Menzies ([EMSE](https://link.springer.com/journal/10664/editorial-board) advisory board; [IST](https://www.sciencedirect.com/journal/information-and-software-technology/about/editorial-board), [JSS](https://www.sciencedirect.com/journal/journal-of-systems-and-software/about/editorial-board) editorial boards); Bowen Xu (EMSE); Wesley Assunção (In Practice Editor, JSS).</span><span class="dot">**ICSE 2028**: Tim Menzies (FOSE Co-Chair), Wesley Assunção (Student Volunteer Chair).</span><span class="dot">**ICSE** PC 2025&ndash;27: Bowen Xu (Review Process Co-Chair 2025, 2027), Marcelo D'Amorim, Tim Menzies (Area Co-Chair 2026).</span><span class="dot">**FSE** PC 2025&ndash;27: Bowen Xu (Review Process Co-Chair 2025), John-Paul Ore, Tim Menzies, Wesley Assunção.</span><span class="dot">**ASE** PC 2025&ndash;26: Marcelo D'Amorim, Sandeep Kuttal, Tim Menzies (Area Chair 2026).</span><span class="dot">**[ISSTA](https://conf.researchr.org/home/issta-2026)** PC 2025&ndash;26: Marcelo D'Amorim.</span><span class="dot">**[ICST](https://conf.researchr.org/home/icst-2027)** PC 2027: Marcelo D'Amorim.</span><span class="dot">**MSR** PC 2025&ndash;27: Katie Stolee, Wesley Assunção, Tim Menzies, Nusrat Zahan.</span><span class="dot">**Katie Stolee**: Program Chair, ASE NIER 2026.</span><span class="dot">**Marcelo D'Amorim**: General Chair, [FSE 2024](https://2024.esec-fse.org/).</span><span class="dot">**Sandeep Kuttal**: General Chair, VL/HCC 2026.</span><span class="dot">**Tim Menzies**: Editor-in-Chief, [Automated SE](https://link.springer.com/journal/10515).</span><span class="dot">**Wesley Assunção**: Program Co-Chair, SSBSE 2026.</span></td>
-    </tr>
-  </tbody>
-</table>
+<div class="dh-story">
+  <a href="https://arxiv.org/abs/2610.38800">Wesley Assun&ccedil;&atilde;o and eBay begin a research collaboration</a>
+  <span>AI agents that help maintain large, configurable software systems. First preprint
+  is up.</span>
+</div>
+
+<p class="dh-more"><a href="news.html">All news</a> &middot;
+<a href="honors.html">Honors &amp; service</a> &middot;
+<a href="/keynotes.html">Keynotes</a> &middot;
+<a href="/pubs.html">Publications</a></p>
+
+<h2 class="dh-subhead">Questions we are chasing</h2>
+
+<div class="dh-teasers">
+  <div class="dh-teaser">
+    <img src="/img/bowen.png" alt="Bowen Xu">
+    <p><a href="https://doi.org/10.1145/3800691">Can software heal itself while it runs?</a><br>Xu, <b>CACM</b></p>
+  </div>
+  <div class="dh-teaser">
+    <img src="/img/sandeep.png" alt="Sandeep Kuttal">
+    <p><a href="https://csc.ncsu.edu/2026/04/shahnewaz-leon-sandeep-kuttal-receive-honorable-mention-at-acm-chi/">Where will programmers click next?</a><br>Kuttal, <b>CHI</b> Honorable Mention</p>
+  </div>
+  <div class="dh-teaser">
+    <img src="/img/katie.png" alt="Katie Stolee">
+    <p><a href="https://doi.org/10.1145/3808120">How do developers really talk to AI?</a><br>Stolee, <b>FSE</b></p>
+  </div>
+</div>
+
+</div>

@@ -62,12 +62,19 @@ LLM-assisted backporting for the Robot Operating System
 Against the bigger-is-better tide: Menzies' [data-light
 challenge](https://dl.acm.org/doi/10.1145/3808192) shows a few
 dozen labels often match massive optimizers across 100+ SE tasks;
-the [EZR toolkit](https://onlinelibrary.wiley.com/journal/1097024x)
-packs a dozen classic learners into under 1000 lines; the
-[MOOT repository](https://github.com/timm/moot) gives everyone
-the data to check us. Kuttal's lab made the same point from the
-HCI side: a sub-10ms behavioral model beat a 32B-parameter LLM at
-predicting developer navigation (VL/HCC 2026).
+the [EZR toolkit](https://timm.fyi/ezr.html) packs a complete AI
+toolkit into about 400 lines of Python that matches or beats
+standard tools like SMAC3 on 120+ SE tasks, while running 500
+times faster; and the [MOOT
+repository](https://github.com/timm/moot) of 120+ multi-objective
+optimization tasks gives everyone the data to check us. Classical
+and neural can also share the work: [run a cheap classical
+learner first, then hand its results to an
+LLM](https://arxiv.org/abs/2607.02583) — on 100+ SE tasks this
+beats the LLM alone with about 30% fewer tokens. Kuttal's lab
+made the same point from the HCI side: a sub-10ms behavioral
+model beat a 32B-parameter LLM at predicting developer navigation
+(VL/HCC 2026).
 
 ## 5. Teaching SE in the AI era
 

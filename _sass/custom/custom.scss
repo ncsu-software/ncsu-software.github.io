@@ -1143,3 +1143,56 @@ table.rankchart {
   color: #4b4953;
   font-style: italic;
 }
+
+// ---------------------------------------------------------------- front page
+// front page ("dh" = door, the hero block): one centred 46rem column, which
+// echoes the centred sidebar panel. Everything here is scoped to .dh.
+.dh { max-width: 46rem; margin: 0 auto; text-align: center; }
+// a band, not a wall: the headline has to clear the fold on a laptop
+.dh-hero { margin: 0 0 0.75rem; }
+.dh-hero img { width: 100%; max-height: 20rem; object-fit: cover;
+               object-position: center 38%; border-radius: 8px; display: block; }
+.dh-hero figcaption { font-size: 0.8rem; color: #555; margin-top: 0.35rem; }
+.dh-nums { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 0 0 1.25rem; }
+.dh-num { min-width: 9rem; max-width: 12rem; }
+.dh-num b { display: block; font-size: 2.1rem; line-height: 1; color: #CC0000; }
+.dh-num span { display: block; font-size: 0.8rem; color: #212121; margin-top: 0.3rem; }
+.dh-btn { display: inline-block; background: #CC0000; color: #fff !important; padding: 0.6rem 1.2rem;
+          border-radius: 6px; font-weight: 600; text-decoration: none !important; }
+.dh-teasers { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.25rem; margin: 0 0 2rem; }
+.dh-teaser img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 6px; }
+.dh-teaser p { margin: 0.5rem 0 0; font-size: 0.9rem; line-height: 1.4; }
+// news is the point of the page: no heading, no rule, straight into the lead story
+.dh-story { margin: 0 0 1.4rem; }
+.dh-story > a { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+.dh-story span { display: block; font-size: 0.85rem; color: #333; margin-top: 0.3rem; }
+.dh-lead > a { font-size: 1.45rem; }
+.dh-lead span { font-size: 0.9rem; }
+.dh-more { font-size: 0.85rem; margin: 0 0 1rem; }
+.dh-subhead {
+  font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+  color: #555; border-top: 1px solid rgba(0, 0, 0, 0.15); padding-top: 0.6rem;
+  margin: 2.25rem 0 1rem;
+}
+
+// the front page starts with the numbers row, so it does not need the
+// theme's 2rem of air above the content
+.main-content-wrap:has(.dh) { padding-top: 0.5rem; }
+
+// the two calls to action, parked at the bottom of the sidebar
+.side-btns {
+  // flex column: everything in this block is centred in the sidebar.
+  // NB: the theme's .side-bar is wider than the visible menu and aligns its
+  // children right, sizing each (nav, header, footer) to 16.5rem -- without
+  // the same width this block hugs the right edge instead of centring.
+  width: 100%;
+  @media (min-width: 50rem) { width: 16.5rem; }
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center; padding: 0.75rem 1rem 0.25rem;
+  // sidebar scale: smaller type and tighter box than the page-size .dh-btn;
+  // block, not inline, so the three lines stack
+  a { display: block; width: fit-content; margin: 0 auto 0.4rem;
+      font-size: 0.75rem; padding: 0.35rem 0.7rem; }
+  span { align-self: center; }
+  span { display: block; font-size: 0.7rem; color: #555; margin-top: 0.2rem; }
+}

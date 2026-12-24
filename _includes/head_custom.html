@@ -95,7 +95,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     a.parentNode.appendChild(ul);
   }
-  sub("{{ '/faculty.html' | relative_url }}", [{% assign faculty = site.data.people | where: "role", "faculty" | sort: "name" %}{% for f in faculty %}{"name": {{ f.name | jsonify }}, "url": {{ site.data.labs[f.lab].url | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}]);
   sub("{{ '/students.html' | relative_url }}", [
     {name: "Apply for Grad School", url: "https://csc.ncsu.edu/academics/graduate/application-deadlines/"}
   ]);

@@ -1,3 +1,10 @@
+{% comment %} the two calls to action live at the bottom of the sidebar,
+   under the nav, so they ride along on every page {% endcomment %}
+<div class="side-btns">
+  <a class="dh-btn" href="{{ '/students.html' | relative_url }}">Study with us</a>
+  <a class="dh-btn" href="{{ '/industry.html' | relative_url }}">Work with us</a>
+  <span>US master's apply till May 1</span>
+</div>
 <footer class="site-footer side-typo">
   <a href="https://github.com/ncsu-software/ncsu-software.github.io/issues">Bug?</a> |
 {% comment %} NB: no /u/2/ in the Drive URL -- that segment means "the third
