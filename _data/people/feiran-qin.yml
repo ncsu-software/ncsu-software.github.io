@@ -1,0 +1,16 @@
+name: "Feiran (Alex) Qin"
+slug: feiran-qin
+role: student
+lab: swat
+email: fqin2@ncsu.edu
+url: https://feiranq.in/
+photo: /img/students/feiran-qin.jpg
+bio: >-
+  PhD student (co-advised with Saikat Dutta at Cornell) working on
+  software testing and reliability for deep learning libraries,
+  compilers, and LLM serving engines. Recent work includes FlashFuzz
+  (ICST 2026, IEEE CS TCSE Best Student Paper Award), Centaur (ICSE
+  2026), and IssueMut (MSR 2026). Interned at Dropbox in 2026 on
+  test-driven AI code review; B.Eng. from ShanghaiTech University
+  with an exchange at UIUC. Outside research: AOSC OS maintenance
+  and photography.
