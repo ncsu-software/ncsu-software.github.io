@@ -1,0 +1,13 @@
+name: "Feiran (Alex) Qin"
+slug: feiran-qin
+role: student
+lab: swat
+email: fqin2@ncsu.edu
+url: https://feiranq.in/
+photo: /img/students/feiran-qin.jpg
+bio: >-
+  Fourth-year PhD student working on automated testing and fuzzing
+  for deep learning libraries, compilers, and LLM inference systems
+  (FlashFuzz, IssueMut, Centaur). Interned at Dropbox on test-driven
+  AI code review; undergrad at ShanghaiTech University. Off hours:
+  maintaining AOSC OS and photography.
