@@ -37,7 +37,5 @@ Waiting on replies:
 To do:
 - Wesley: two Distinguished Reviewer awards, ICSE 2026 SEET and EASE 2026
   (find official pages first)
-- photos for Lawrence Arkoh and Saba Khanmohammadi (in Drive; need
-  downloading)
 - Sandeep's 2027 "Beyond the Code" paper: add once accepted
 - All Papers page does not display `note:` (e.g. the ICSE 2027 invited talk)
