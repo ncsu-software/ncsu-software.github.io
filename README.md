@@ -9,6 +9,8 @@ has_toc: false
 
 <div class="dh" markdown="0">
 
+<h1 class="sr-only">NC State Software Engineering</h1>
+
 <div class="dh-nums">
   <div class="dh-num"><b><a href="rankings.html">#4</a></b><span>in the US by SE research output</span></div>
   <div class="dh-num"><b>20</b><span>SE faculty &mdash; most in the North America top ten</span></div>

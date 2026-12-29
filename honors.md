@@ -9,11 +9,11 @@ description: "Awards, fellowships and editorial service."
 
 **Bowen Xu**: ACM SIGSOFT Distinguished Paper, ICPC 2026; IEEE TCSE Distinguished Paper, ICSME 2026.
 
-**Marcelo D'Amorim**: IEEE TCSE Best Student Paper, ICST 2026, for ["Evaluating the Effectiveness of Coverage-Guided Fuzzing for Testing Deep Learning Library APIs"](https://arxiv.org/abs/2509.14626).
+**Marcelo D'Amorim**: IEEE TCSE Best Student Paper, ICST 2026, for ["How Effective Is Coverage-Guided Fuzzing to Test Deep Learning Library APIs?"](https://doi.org/10.1109/icst69053.2026.00023).
 
 **Honorable Mention at CHI 2026** for ["Where Will They Click Next?"](https://csc.ncsu.edu/2026/04/shahnewaz-leon-sandeep-kuttal-receive-honorable-mention-at-acm-chi/) (Shahnewaz Leon & Sandeep Kuttal) — top of 7,500+ submissions.
 
-**Shandler Mason** (PhD student, HFXE): [DIS 2026 Honorable Mention](https://news.ncsu.edu/2026/05/improving-online-collaboration/) for her remote-collaboration paper.
+**Shandler Mason** (PhD 2026, HFXE; now faculty, Norfolk State): [DIS 2026 Honorable Mention](https://news.ncsu.edu/2026/05/improving-online-collaboration/) for her remote-collaboration paper.
 
 **Tim Menzies**: ACM Fellow, IEEE Fellow, ASE Fellow, member of inaugural class of the [ACM SIGSOFT Software Engineering Academy](https://csc.ncsu.edu/2026/09/williams-menzies-inducted-into-inaugural-class-of-the-acm-sigsoft-software-engineering-academy/); named a 2026 Springer Nature Editor of Distinction (for EiC, [Automated SE](https://link.springer.com/journal/10515)).
 

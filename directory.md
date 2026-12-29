@@ -15,7 +15,7 @@ Student here and not listed (or something is wrong)? See
 
 {% assign labs = site.data.labs | where_exp: "l", "l.key" | sort: "key" %}
 {% for lab in labs %}
-{% assign folks = site.data.people | where: "lab", lab.key | where_exp: "p", "p.role != 'faculty'" | where_exp: "p", "p.role != 'alumni'" | sort: "name" %}
+{% assign folks = site.data.people | where: "lab", lab.key | where_exp: "p", "p.role != 'faculty'" | where_exp: "p", "p.role != 'alumni'" | where_exp: "p", "p.role != 'collaborator'" | sort: "name" %}
 {% if folks.size > 0 %}
 <h2 id="{{ lab.key }}">{{ lab.name }} <small>({{ site.data.people[lab.lead].name }})</small></h2>
 <div class="dir">
@@ -33,6 +33,12 @@ Student here and not listed (or something is wrong)? See
 </div>
 {% endif %}
 {% endfor %}
+
+{% assign friends = site.data.people | where: "role", "collaborator" | sort: "name" %}
+<h2 id="collaborators">Collaborators</h2>
+<ul>
+{% for p in friends %}<li id="{{ p.slug }}"><a href="{{ p.url }}">{{ p.name }}</a> (with {{ site.data.labs[p.lab].name | default: "HFXE Lab" }}): {{ p.bio }}</li>
+{% endfor %}</ul>
 
 ## Add yourself (or fix your entry)
 {: #add}

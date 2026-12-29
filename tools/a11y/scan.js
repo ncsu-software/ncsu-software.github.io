@@ -163,6 +163,7 @@ async function axeRun(page) {
       const bad = [];
       if (document.documentElement.scrollWidth > document.documentElement.clientWidth + 2) bad.push('page scrolls sideways under the 1.4.12 spacing override');
       document.querySelectorAll('p,li,td,th,h1,h2,h3,figcaption').forEach(el => {
+        if (el.closest('.sr-only')) return;   // clipped on purpose
         const cs = getComputedStyle(el);
         if (el.scrollHeight > el.clientHeight + 4 && /hidden|clip/.test(cs.overflowY)) bad.push(`text clipped: "${el.textContent.trim().slice(0, 30)}"`);
       });
@@ -176,6 +177,8 @@ async function axeRun(page) {
   let page = await browser.newPage();
   await page.setViewport({ width: 1280, height: 900 });
   await page.goto(BASE + '/', { waitUntil: 'networkidle2' });
+  // the front page may or may not carry a slideshow
+  if (await page.$('.marquee')) {
   const frame = () => page.evaluate(() => [...document.querySelectorAll('.marquee figure')].findIndex(f => f.classList.contains('on')));
   const btn = await page.evaluate(() => { const b = document.querySelector('.marquee-pause'); b.focus(); const ok = document.activeElement === b; b.click(); return ok; });
   if (!btn) note('marquee', 'pause button is not keyboard focusable (2.1.1)');
@@ -185,12 +188,13 @@ async function axeRun(page) {
   await page.evaluate(() => document.querySelector('.marquee-pause').click());
   await new Promise(r => setTimeout(r, 6000));
   if (await frame() === f0) note('marquee', 'play does not resume the slideshow');
+  }
   await page.close();
 
   page = await browser.newPage();
   await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await page.setViewport({ width: 1280, height: 900 });
-  await page.goto(BASE + '/', { waitUntil: 'networkidle2' });
+  await page.goto(BASE + '/news.html', { waitUntil: 'networkidle2' });
   const r0 = await page.evaluate(() => [...document.querySelectorAll('.marquee figure')].findIndex(f => f.classList.contains('on')));
   await new Promise(r => setTimeout(r, 11000));
   const rm = await page.evaluate(() => ({ idx: [...document.querySelectorAll('.marquee figure')].findIndex(f => f.classList.contains('on')), anim: getComputedStyle(document.querySelector('a.hiring')).animationName }));

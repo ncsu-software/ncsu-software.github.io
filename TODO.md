@@ -28,16 +28,10 @@ view); Drive intray->done workflow.
 - news archive + honors: start accumulating dated entries
 
 ## cycle back (added 2026-12-16)
-Fix on the Home page:
-- Shandler Mason still listed as "PhD student"; now faculty, Norfolk State
-- Marcelo's ICST 2026 award paper still has its old title; now "How
-  Effective Is Coverage-Guided Fuzzing to Test Deep Learning Library APIs?"
-
 Waiting on replies:
-- Bowen: which of 5 held papers to use (restore from commit a0b1962,
-  `_data/papers/2026-xu-*.yml`); is the preview site ready, and where?
-- Sandeep: photo and college for Sthapit; Leon's next job; link for
-  "Beyond the Code" (HCII 2026)
+- Sandeep: is Sthapit happy to have photo + college (St. Mary's College
+  of Maryland) public? Leon's next job; link for "Beyond the Code" (HCII 2026)
+- Wesley: Daphne's quote + contracts sign-off for the eBay press release
 - Wesley: exact name of the RE 2026 award (JI-RADAR paper)
 
 To do:
